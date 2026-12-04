@@ -1,5 +1,0 @@
-<resources>
-    <style name="Theme.ClContacts" parent="android:Theme.DeviceDefault.NoActionBar">
-        <item name="android:windowBackground">@color/cl_bg</item>
-    </style>
-</resources>
